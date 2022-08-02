@@ -1,3 +1,3 @@
-![github img](https://www.google.com/imgres?imgurl=https%3A%2F%2Ffoundations.projectpythia.org%2F_images%2FGitHub-logo.png&imgrefurl=https%3A%2F%2Ffoundations.projectpythia.org%2Ffoundations%2Fgithub%2Fwhat-is-github.html&tbnid=ECqRgpVdvbaoQM&vet=12ahUKEwj9hY3jyaf5AhX-yKACHRazD0kQMygDegUIARDgAQ..i&docid=OcYRdSEZbChkgM&w=3840&h=2160&q=github%20image&ved=2ahUKEwj9hY3jyaf5AhX-yKACHRazD0kQMygDegUIARDgAQ)
+![github img](https://www.google.com/imgres?imgurl=https%3A%2F%2F1000logos.net%2Fwp-content%2Fuploads%2F2018%2F11%2FGitHub-logo.jpg&imgrefurl=https%3A%2F%2F1000logos.net%2Fgithub-logo%2F&tbnid=AhwzV_5Hi2NFbM&vet=12ahUKEwiGxNOkyqf5AhXkILcAHTfjCQgQMygCegUIARDFAQ..i&docid=2RrOa4w_PYanyM&w=2000&h=1156&q=github%20image&hl=en-GB&ved=2ahUKEwiGxNOkyqf5AhXkILcAHTfjCQgQMygCegUIARDFAQ)
 
 ## Demo wiki
